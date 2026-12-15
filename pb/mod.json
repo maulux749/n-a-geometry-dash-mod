@@ -1,0 +1,53 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"version": "v1.1.0",
+	"id": "ai.predictivebuffer",
+	"name": "Predictive Input Buffer",
+	"developer": "lilWC",
+	"description": "Trajectory-based 1-2 frame press and wave release input buffer.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"description": "Master switch for the whole mod.",
+			"default": true
+		},
+		"press-buffer": {
+			"type": "bool",
+			"name": "Orb press buffer",
+			"description": "A click made slightly <cy>before</c> touching an orb still activates it.",
+			"default": true
+		},
+		"press-frames": {
+			"type": "int",
+			"name": "Press buffer (frames)",
+			"description": "How many frames (at 60 FPS) before the orb a click still counts.",
+			"default": 2,
+			"min": 1,
+			"max": 2,
+			"control": {
+				"slider": true
+			}
+		},
+		"wave-buffer": {
+			"type": "bool",
+			"name": "Wave release buffer",
+			"description": "Very short wave taps are held for a minimum number of frames so they are not lost.",
+			"default": true
+		},
+		"wave-frames": {
+			"type": "int",
+			"name": "Wave hold (frames)",
+			"description": "Minimum frames (at 60 FPS) a wave click stays pressed before the release is applied.",
+			"default": 1,
+			"min": 1,
+			"max": 2,
+			"control": {
+				"slider": true
+			}
+		}
+	}
+}
